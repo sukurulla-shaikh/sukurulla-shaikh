@@ -1,47 +1,35 @@
+# Hi, I’m Sukurulla Shaikh 👋
 
-# Sukurulla Shaikh
-### Manager | Senior Software Developer | .NET Specialist
+**Senior .NET Developer · Software Architect · Manager** — Navi Mumbai, India
 
-🚀 7+ Years of Software Development Experience
+I have 7+ years of experience building enterprise web applications, specialising in multi-tenant ERP and CRM platforms for logistics and shipping.
 
-I build enterprise-grade ERP, CRM, Logistics and Business Intelligence applications.
+## What I do
+- Design secure, multi-tenant APIs with ASP.NET Core and EF Core
+- Build React and Angular frontends with TypeScript
+- Optimise SQL Server (stored procedures, indexing, query tuning)
+- Lead teams, review code and mentor developers
 
-### Technical Expertise
+## Tech stack
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_9-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Backend**
-C#, .NET 9, .NET 8, ASP.NET Core, Web API, EF Core
+**Architecture:** Clean Architecture · Multi-tenancy · REST · JWT and role-based access · Audit logging
 
-**Frontend**
-React, Angular, TypeScript, JavaScript, Vite
+## Featured work
+| Project | What it covers | Stack |
+|---|---|---|
+| Multi-tenant logistics CRM | Quotations, tasks, master data, tenant isolation | .NET 9, React, SQL Server |
+| Logistics and shipping ERP | Sales, bookings, shipments, finance, KPI dashboards | ASP.NET MVC, SQL Server |
+| Multi-protocol email platform | Gmail, Microsoft Graph, IMAP, SMTP, POP3 | ASP.NET Core 8 |
 
-**Database**
-SQL Server, MySQL, Stored Procedures, Query Optimization
+> These are professional projects, so their source code is private.
 
-**Architecture**
-Clean Architecture, Multi-Tenant Architecture, Microservices,
-REST APIs, JWT, RBAC, Audit Logging
-
-**Cloud & DevOps**
-Azure, AWS, Docker, IIS, GitHub Actions, PowerShell
-
-### Featured Projects
-
-- Vlogicx ERP – Logistics & Shipping ERP
-- VisionCRM – Multi-Tenant Shipping CRM
-- VisionCRM.Mail – Enterprise Email Platform
-- Crest-Management CRM – Logistics CRM
-- Anmol 2.1 – HR & Operations Application
-- Addobiz – Business Referral Platform
-
-### Areas of Interest
-
-- Enterprise Software Architecture
-- SaaS Application Development
-- AI & LLM Integration
-- Cloud Engineering
-- Team Leadership
-
-### Connect With Me
-
-GitHub: https://github.com/ssukurulla1995
-Email: ssukurulla1995@outlook.com
+## Contact
+📧 ssukurulla1995@outlook.com
